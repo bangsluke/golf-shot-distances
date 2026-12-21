@@ -44,13 +44,16 @@
       "glob": "10.5.0"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "9.0.9"
+      "minimatch": "^11.0.8"
     },
     "brace-expansion@2": "^2.1.7",
     "brace-expansion@5": "^5.0.12",
     "postcss": "$postcss",
     "js-yaml": "^4.3.3",
     "fast-uri": "^3.1.9",
-    "@babel/core": "7.29.6"
+    "@babel/core": "7.29.6",
+    "workbox-build": {
+      "glob": "^14.0.9"
+    }
   }
 }
